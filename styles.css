@@ -1,0 +1,50 @@
+body {
+    margin: 20px;
+    font-family: Helvetic, Arial;
+}
+
+.avatar {
+    width: 150px;
+    border-radius: 10px;
+}
+
+.card {
+    width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    background: #40E0D0;
+    color: #2b2839;
+    border-bottom: 6px solid #008B8B;
+    border-right: 4px solid #008B8B;
+    border-radius: 10px;    
+    transition: background-color 0.5s ease, color 0.5s ease;    
+}
+
+.card:hover {
+  background-color: cyan;
+  color: black;
+  cursor: pointer; /* Changes the cursor to a pointer on hover */
+}
+
+
+
+/*
+Stretch goals:
+Find other ways you can personalize 
+the design of your business card, e.g.:
+- change the border(s)
+- add border radius
+- shuffle the layout
+- shadows        🤯
+- hover effects  🤯🤯
+- animations     🤯🤯🤯
+*/
+
+/*
+Final challenge:
+Download the code to your local computer and place it
+in a folder called "business-card"
+*/
